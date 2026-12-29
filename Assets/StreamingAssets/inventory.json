@@ -1,0 +1,100 @@
+{
+    "slots": [
+        {
+            "isOccupied": true,
+            "itemID": "gold_coin",
+            "itemName": "Gold Coin",
+            "quantity": 60
+        },
+        {
+            "isOccupied": true,
+            "itemID": "iron_sword",
+            "itemName": "Iron Sword",
+            "quantity": 4
+        },
+        {
+            "isOccupied": true,
+            "itemID": "health_potion",
+            "itemName": "Health Potion",
+            "quantity": 7
+        },
+        {
+            "isOccupied": false,
+            "itemID": "",
+            "itemName": "",
+            "quantity": 0
+        },
+        {
+            "isOccupied": false,
+            "itemID": "",
+            "itemName": "",
+            "quantity": 0
+        },
+        {
+            "isOccupied": false,
+            "itemID": "",
+            "itemName": "",
+            "quantity": 0
+        },
+        {
+            "isOccupied": false,
+            "itemID": "",
+            "itemName": "",
+            "quantity": 0
+        },
+        {
+            "isOccupied": false,
+            "itemID": "",
+            "itemName": "",
+            "quantity": 0
+        },
+        {
+            "isOccupied": false,
+            "itemID": "",
+            "itemName": "",
+            "quantity": 0
+        },
+        {
+            "isOccupied": false,
+            "itemID": "",
+            "itemName": "",
+            "quantity": 0
+        },
+        {
+            "isOccupied": false,
+            "itemID": "",
+            "itemName": "",
+            "quantity": 0
+        },
+        {
+            "isOccupied": false,
+            "itemID": "",
+            "itemName": "",
+            "quantity": 0
+        },
+        {
+            "isOccupied": false,
+            "itemID": "",
+            "itemName": "",
+            "quantity": 0
+        },
+        {
+            "isOccupied": false,
+            "itemID": "",
+            "itemName": "",
+            "quantity": 0
+        },
+        {
+            "isOccupied": false,
+            "itemID": "",
+            "itemName": "",
+            "quantity": 0
+        },
+        {
+            "isOccupied": false,
+            "itemID": "",
+            "itemName": "",
+            "quantity": 0
+        }
+    ]
+}

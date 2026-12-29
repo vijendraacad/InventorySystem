@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: b9783b7ed9bb9e843a8cd14543976bde
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -508478485199497942
+    second: game-icons-with-potions-gold-crown-heart-coins-free-vector_0
+  - first:
+      213: 7980070948315771923
+    second: game-icons-with-potions-gold-crown-heart-coins-free-vector_1
+  - first:
+      213: -8522260753076727678
+    second: game-icons-with-potions-gold-crown-heart-coins-free-vector_2
+  - first:
+      213: -5674179783215255404
+    second: game-icons-with-potions-gold-crown-heart-coins-free-vector_3
+  - first:
+      213: 2106231373232321223
+    second: game-icons-with-potions-gold-crown-heart-coins-free-vector_4
+  - first:
+      213: -8419933245376638792
+    second: game-icons-with-potions-gold-crown-heart-coins-free-vector_5
+  - first:
+      213: -6443740292071967374
+    second: game-icons-with-potions-gold-crown-heart-coins-free-vector_6
+  - first:
+      213: -8286168428549151672
+    second: game-icons-with-potions-gold-crown-heart-coins-free-vector_7
+  - first:
+      213: -2489826545525408400
+    second: game-icons-with-potions-gold-crown-heart-coins-free-vector_8
+  - first:
+      213: -4695235303167385835
+    second: game-icons-with-potions-gold-crown-heart-coins-free-vector_9
+  - first:
+      213: 8139220234421242970
+    second: game-icons-with-potions-gold-crown-heart-coins-free-vector_10
+  - first:
+      213: 7042864103315233689
+    second: game-icons-with-potions-gold-crown-heart-coins-free-vector_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: game-icons-with-potions-gold-crown-heart-coins-free-vector_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 212
+        width: 80
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2551c1038581f8f0800000000000000
+      internalID: -508478485199497942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: game-icons-with-potions-gold-crown-heart-coins-free-vector_1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 212
+        width: 68
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314b6cc4f38eebe60800000000000000
+      internalID: 7980070948315771923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: game-icons-with-potions-gold-crown-heart-coins-free-vector_2
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 214
+        width: 53
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280db997ff8dab980800000000000000
+      internalID: -8522260753076727678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: game-icons-with-potions-gold-crown-heart-coins-free-vector_3
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 224
+        width: 95
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49070cddc834141b0800000000000000
+      internalID: -5674179783215255404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: game-icons-with-potions-gold-crown-heart-coins-free-vector_4
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 134
+        width: 65
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2bb405646da3d10800000000000000
+      internalID: 2106231373232321223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: game-icons-with-potions-gold-crown-heart-coins-free-vector_5
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 134
+        width: 67
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b0d2d4f253662b80800000000000000
+      internalID: -8419933245376638792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: game-icons-with-potions-gold-crown-heart-coins-free-vector_6
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 134
+        width: 69
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275bd22485c3396a0800000000000000
+      internalID: -6443740292071967374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: game-icons-with-potions-gold-crown-heart-coins-free-vector_7
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 136
+        width: 74
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844654b57bd910d80800000000000000
+      internalID: -8286168428549151672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: game-icons-with-potions-gold-crown-heart-coins-free-vector_8
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 31
+        width: 76
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07dbe91d2fb527dd0800000000000000
+      internalID: -2489826545525408400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: game-icons-with-potions-gold-crown-heart-coins-free-vector_9
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 42
+        width: 91
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f95d14e5c27deb0800000000000000
+      internalID: -4695235303167385835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: game-icons-with-potions-gold-crown-heart-coins-free-vector_10
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 35
+        width: 67
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c89550ea154f070800000000000000
+      internalID: 8139220234421242970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: game-icons-with-potions-gold-crown-heart-coins-free-vector_11
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 34
+        width: 56
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b547756974db160800000000000000
+      internalID: 7042864103315233689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      game-icons-with-potions-gold-crown-heart-coins-free-vector_0: -508478485199497942
+      game-icons-with-potions-gold-crown-heart-coins-free-vector_1: 7980070948315771923
+      game-icons-with-potions-gold-crown-heart-coins-free-vector_10: 8139220234421242970
+      game-icons-with-potions-gold-crown-heart-coins-free-vector_11: 7042864103315233689
+      game-icons-with-potions-gold-crown-heart-coins-free-vector_2: -8522260753076727678
+      game-icons-with-potions-gold-crown-heart-coins-free-vector_3: -5674179783215255404
+      game-icons-with-potions-gold-crown-heart-coins-free-vector_4: 2106231373232321223
+      game-icons-with-potions-gold-crown-heart-coins-free-vector_5: -8419933245376638792
+      game-icons-with-potions-gold-crown-heart-coins-free-vector_6: -6443740292071967374
+      game-icons-with-potions-gold-crown-heart-coins-free-vector_7: -8286168428549151672
+      game-icons-with-potions-gold-crown-heart-coins-free-vector_8: -2489826545525408400
+      game-icons-with-potions-gold-crown-heart-coins-free-vector_9: -4695235303167385835
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
