@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6511b2948afb5c240bf0aff6d896fe67, type: 3}
+  m_Name: HealthPotion
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  itemId: health_potion
+  displayName: Health Potion
+  description: Restores 50 HP
+  icon: {fileID: 21300000, guid: 8f2f8cb71c1244e41ade888e03f941cf, type: 3}
+  itemType: 1
+  maxStack: 20
+  healthRestore: 50
+  manaRestore: 0
+  equipmentSlot: 0
+  attackBonus: 0
+  defenseBonus: 0

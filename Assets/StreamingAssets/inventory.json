@@ -4,7 +4,7 @@
             "isOccupied": true,
             "itemID": "gold_coin",
             "itemName": "Gold Coin",
-            "quantity": 60
+            "quantity": 70
         },
         {
             "isOccupied": true,
@@ -16,7 +16,7 @@
             "isOccupied": true,
             "itemID": "health_potion",
             "itemName": "Health Potion",
-            "quantity": 7
+            "quantity": 8
         },
         {
             "isOccupied": false,
